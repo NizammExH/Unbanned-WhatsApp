@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Unban WhatsApp — Dewaa Nizamm</title>
+<link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Inter:wght@300;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="dewaa.css">
+</head>
+<body>
+<!-- Background Animation -->
+<div class="bg-animation" id="bgAnimation"></div>
+
+<header class="topbar">
+  <button class="menu-btn" id="menuToggle" aria-label="Buka menu">&#9776;</button>
+  <div class="title-top">Unban WhatsApp</div>
+</header>
+
+<!-- SIDEBAR (dengan nomor dan link yang diperbarui) -->
+<nav class="sidebar" id="sidebarMenu" aria-hidden="true">
+  <ul>
+    <li class="has-submenu">
+      <a href="javascript:void(0)" id="contactToggle"><i class="fa-solid fa-headset"></i> Contact Admin <i class="fa-solid fa-chevron-down" style="margin-left:auto; font-size:12px;"></i></a>
+      <ul class="submenu" id="contactSubmenu">
+        <li><a href="https://wa.me/6285184110915" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a></li>
+        <li><a href="https://t.me/DewaaNizammAI" target="_blank" rel="noopener"><i class="fa-brands fa-telegram"></i> Telegram</a></li>
+      </ul>
+    </li>
+
+    <li class="has-submenu">
+      <a href="javascript:void(0)" id="infoToggle"><i class="fa-solid fa-newspaper"></i> Info Website Terbaru <i class="fa-solid fa-chevron-down" style="margin-left:auto; font-size:12px;"></i></a>
+      <ul class="submenu" id="infoSubmenu">
+        <li><a href="https://whatsapp.com/channel/0029Vb71BN465yD702sujJ2B" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> WhatsApp Channel</a></li>
+      </ul>
+    </li>
+
+    <li class="has-submenu">
+      <a href="javascript:void(0)" id="jasaToggle"><i class="fa-solid fa-code"></i> Jasa Pembuatan Web <i class="fa-solid fa-chevron-down" style="margin-left:auto; font-size:12px;"></i></a>
+      <ul class="submenu" id="jasaSubmenu">
+        <li><a href="https://wa.me/6285184110915" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a></li>
+        <li><a href="https://t.me/DewaaNizammAI" target="_blank" rel="noopener"><i class="fa-brands fa-telegram"></i> Telegram</a></li>
+      </ul>
+    </li>
+  </ul>
+</nav>
+
+<div class="overlay" id="overlay" aria-hidden="true"></div>
+
+<div class="main-container">
+  <div class="profile-container">
+    <img src="UNBAN.JPG" alt="Profile Dewaa Nizamm" class="profile-image">
+    <div class="profile-title">Unban WhatsApp</div>
+  </div>
+
+  <label class="form-label" for="nomor">Nomor WhatsApp yang diblokir</label>
+  <input type="tel" id="nomor" class="input" placeholder="+62xxxxxxxxxxx" inputmode="tel" aria-required="true" />
+  
+  <label class="form-label" for="alasan">Pilih Opsi Band</label>
+  <select id="alasan" class="input" aria-required="true">
+    <option value="">-- Pilih alasan --</option>
+    <option value="Opsi Spam">Opsi Spam</option>
+    <option value="Opsi Permanen">Opsi Permanen</option>
+    <option value="Opsi Permanen Batu">Opsi Permanen Batu</option>
+    <option value="Opsi Reset Otp">Opsi Reset Otp</option>
+  </select>
+  
+  <button class="btn" id="sendBtn" aria-label="Kirim Banding">KIRIM BANDING</button>
+  <div class="status" id="statusArea" aria-live="polite"></div>
+  <div class="small">Saat tombol ditekan: sistem akan mencoba membuka aplikasi Gmail (Android). Silahkan kirim pesannya lalu tunggu balasan WhatsApp.</div>
+</div>
+
+<!-- Audio Element -->
+<audio id="bg-music" loop>
+  <source src="UNBAN.MP3" type="audio/mpeg">
+  Browser kamu tidak mendukung audio.
+</audio>
+
+<script src="mikirdewaa.js"></script>
+</body>
+</html>
